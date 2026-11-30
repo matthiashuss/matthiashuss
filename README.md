@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pumpkinton&theme=tokyonight&ring=1E6FEB&fire=1E6FEB&currStreakLabel=1E6FEB" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matthiashuss&theme=tokyonight&ring=1E6FEB&fire=1E6FEB&currStreakLabel=1E6FEB" />
 </p>
 
 ---
