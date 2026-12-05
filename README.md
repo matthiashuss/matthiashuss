@@ -2,9 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E6FEB,100:0A2E6E&height=220&section=header&text=Hi,+I+am+Matthias+👋&fontSize=40&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Turning+technology+into+business+impact&descAlignY=58&descSize=20&descColor=ffffff" width="100%"/>
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=1E6FEB&center=true&vCenter=true&width=600&lines=Hello!+Welcome+to+my+GitHub...;Powered+by+coffee+and+bananas+%F0%9F%8D%8C" alt="Typing SVG" />
-</p> -->
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matthias-huss/">
@@ -38,10 +38,10 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=matthiashuss&show_icons=true&theme=tokyonight&title_color=1E6FEB&icon_color=1E6FEB&text_color=ffffff&bg_color=0d1117" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matthiashuss&layout=compact&theme=tokyonight&title_color=1E6FEB&text_color=ffffff&bg_color=0d1117" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=matthiashuss&theme=tokyonight&ring=1E6FEB&fire=1E6FEB&currStreakLabel=1E6FEB" />
